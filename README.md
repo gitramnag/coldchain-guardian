@@ -2,7 +2,11 @@
 
 Real-time decisions for refrigerated trucks, built on Confluent Cloud.
 
-![The Control Tower dashboard during a live run](docs/live-dashboard.png)
+<p align="center">
+  <img src="docs/overview.png" width="640" alt="Overview: three trucks get three different decisions (continue, inspect, divert to a cold hub), and the pipeline that makes them: Kafka, Flink, a streaming agent and Lightning Tables">
+</p>
+
+The picture above is the whole idea. Three trucks have a cooling problem, and each gets the decision that fits where it is. Below it is the pipeline on Confluent Cloud that makes the call. The sections that follow explain each part, and [Deploy it](#deploy-it-in-your-own-confluent-cloud-environment) shows how to run it in your own account.
 
 ## Why this exists
 
@@ -32,6 +36,10 @@ With each decision it writes:
 The team sees the fleet and every decision on a live dashboard.
 
 ### Example from a live run
+
+![The Control Tower dashboard during a live run on Confluent Cloud](docs/live-dashboard.png)
+
+The dashboard shows each truck on the left and the agent's decisions on the right. Two of those decisions, word for word:
 
 > **TRK-01, vaccines worth ₹4.2 crore: DIVERT TO HUB, risk HIGH**
 >
