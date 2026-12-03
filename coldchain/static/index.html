@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold-Chain Control Tower</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <b>Cold-Chain Control Tower</b>
+    <span>Confluent Cloud · Kafka · Flink · Streaming Agents</span>
+  </div>
+  <div class="kpis">
+    <div><span class="k" id="k-trucks">–</span><span class="l">trucks live</span></div>
+    <div><span class="k" id="k-risk">–</span><span class="l">need attention</span></div>
+    <div><span class="k" id="k-decisions">–</span><span class="l">agent decisions</span></div>
+    <div class="saved"><span class="k" id="k-saved">₹0</span><span class="l">cargo value saved</span></div>
+  </div>
+  <span id="mode" class="mode">CONNECTING</span>
+</header>
+
+<main>
+  <section class="fleet">
+    <h2>Fleet, live <small>one row per truck, updated every 10 s</small></h2>
+    <div id="fleet" class="grid"></div>
+  </section>
+
+  <section class="feed">
+    <h2>Guardian agent decisions <small>shipment_decisions</small></h2>
+    <ul id="feed"><li class="empty">Waiting for the first decision. The agent only runs on trucks that need attention.</li></ul>
+  </section>
+</main>
+
+<footer>Built on the Confluent quickstart-streamhouse lab (Apache 2.0). Trucks, cargo and customers are simulated.</footer>
+<script src="app.js"></script>
+</body>
+</html>
